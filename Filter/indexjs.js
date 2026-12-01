@@ -23,3 +23,6 @@ function getMostFavoriteSport(arr){
 // Kỳ vọng
 console.log(getMostFavoriteSport(sports)) 
 // Output: [{ name: 'Bóng rổ, like: 6 }, { name: 'Bóng đá, like: 10 }]
+
+
+//nac qucohuy
