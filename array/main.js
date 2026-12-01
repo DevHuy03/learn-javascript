@@ -68,3 +68,6 @@ var course1 = courses.filter(function(value, index){
     return value.price === 200;
 });
 console.log(course1);
+
+
+/// them de test pull dc k 
