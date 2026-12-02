@@ -6,7 +6,7 @@ const sports = [
     {
         name: 'Bơi lội',
         like: 5
-    },
+    }
     {
         name: 'Bóng đá',
         like: 10
